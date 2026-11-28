@@ -2,8 +2,7 @@
 
 The landing page for [Slayer](https://github.com/janearc/slayer), the
 open-source Go and Metal ray tracer by jane michelle arc. This site belongs
-to jane michelle arc. Louie Sakoda maintains it, and will transfer it to
-jane on request.
+to jane michelle arc. Louie Sakoda maintains it.
 
 - `index.html` is the page. There is no build step for it.
 - `assets/css/theme.css` holds every colour: Chroma's vaporwave colourway,
@@ -14,6 +13,10 @@ jane on request.
   films slayer drew, and `assets/full/` the 2K and 4K renders the contact
   sheet opens. Nothing on the page is a stand-in. Keep each file under
   10 MB.
+- `caprica.html` and `assets/caprica/` hold the twelve views from the
+  Caprica system look book and three films. These are original renders from
+  related scene versions; the newer Fresno surface is an experimental
+  renderer study. The page links to released scene files and sources.
 - `catalogue/` is the manufactory's specimen book, in the site's design.
 - `docs/` holds reading pages: `visual-guide.html` is copied from slayer's
   own guide at the commit it names; `ferruccio.html` is written for the

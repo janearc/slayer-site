@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>the caprica system · slayer</title>
+<meta name="description" content="Twelve views of Caprica, Fresno, Amber and Azure: a fictional planetary system made with Slayer.">
+<link rel="icon" href="assets/brand/slayer-icon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="assets/css/theme.css">
+<style>
+:root { color-scheme: dark; --display: "Avenir Next", "Nunito Sans", sans-serif; --text: "Iowan Old Style", "Source Serif 4", Georgia, serif; --gutter: clamp(16px, 5vw, 56px); }
+* { box-sizing: border-box; }
+html { background: var(--ground); scroll-behavior: smooth; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 24px/1.75 var(--text); letter-spacing: .015em; font-variant-ligatures: none; -webkit-text-size-adjust: 100%; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 3px; }
+img { display: block; width: 100%; height: auto; background: var(--panel); border-radius: 4px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter); }
+.bar { border-bottom: 1px solid var(--border); }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+.lockup { display: flex; align-items: center; gap: 10px; color: var(--heading); text-decoration: none; font: 800 26px/1 var(--display); }
+.lockup img { width: 32px; height: 32px; border-radius: 7px; }
+.bar nav { display: flex; flex-wrap: wrap; gap: 24px; font: 400 18px/1.4 var(--display); }
+.bar nav a { color: var(--ink); text-decoration: none; }
+.bar nav a:hover { color: var(--link); }
+.opening { margin: 0; background: var(--ground); }
+.opening video { display: block; width: 100%; height: auto; max-height: 76vh; object-fit: cover; }
+.opening .still { display: none; }
+.opening img { width: 100%; height: auto; max-height: 76vh; object-fit: cover; border-radius: 0; }
+header.intro { padding: 64px 0 40px; max-width: 820px; }
+.eyebrow { color: var(--accent); font: 400 18px/1.5 var(--display); }
+h1, h2, h3 { margin: 0; color: var(--heading); font-family: var(--display); font-weight: 800; letter-spacing: -.01em; text-wrap: balance; }
+h1 { font-size: clamp(48px, 7vw, 86px); line-height: 1.04; margin-top: 12px; }
+h2 { font-size: clamp(30px, 4vw, 44px); line-height: 1.15; }
+h3 { font-size: 26px; line-height: 1.25; }
+header.intro p { margin: 28px 0 0; }
+figure { margin: 0; }
+figure h3 { margin-top: 16px; }
+figcaption { margin-top: 10px; font-size: 18px; line-height: 1.6; color: var(--dim); }
+
+.moving { margin: 32px 0 80px; }
+.moving .grid { margin-top: 32px; }
+.moving video { display: block; width: 100%; height: auto; background: var(--panel); }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px 32px; }
+.notes { border-top: 1px solid var(--border); margin-top: 96px; padding: 64px 0 96px; max-width: 850px; }
+.notes p, .notes ul { margin: 20px 0 0; }
+.notes h2:not(:first-child) { margin-top: 56px; }
+footer { border-top: 1px solid var(--border); padding: 40px 0 56px; color: var(--dim); font-size: 18px; }
+@media (max-width: 700px) { body { font-size: 20px; } .grid { grid-template-columns: 1fr; gap: 48px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .opening video { display: none; } .opening .still { display: block; } }
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="lockup" href="index.html"><img src="assets/brand/slayer-icon-64.png" alt="" width="32" height="32">slayer</a>
+  <nav aria-label="Site"><a href="index.html#source">how it works</a><a href="index.html#frames">frames</a><a href="https://github.com/janearc/slayer">github</a></nav>
+</div></header>
+<main>
+  <figure class="opening">
+    <video src="assets/caprica/films/hero-crossing-tight.mp4" poster="assets/caprica/00-limb-fresno.png" width="1280" height="720" autoplay muted loop playsinline aria-label="Fresno crosses above the curved clouds of Caprica."></video>
+    <a class="still" href="assets/caprica/00-limb-fresno.png"><img src="assets/caprica/00-limb-fresno.png" width="2048" height="1152" alt="Fresno above Caprica’s curved cloud limb."></a>
+  </figure>
+  <div class="wrap">
+  <header class="intro">
+    <div class="eyebrow">a system in twelve views</div>
+    <h1>the caprica system</h1>
+    <p>Caprica is an earth-like world orbiting Fresno, a rotating lava
+    drop roughly 600 times the mass of Jupiter, compressed to a world not
+    much wider than Earth. Amber, a yellow gas giant, lives uncomfortably close to the larger
+    of the system’s two stars. Farther out is Azure, a blue giant with
+    Hatzegopteryx soaring above its clouds. The system is plausible, but not
+    accurate, deliberately created to be beautiful and stretch the renderer.</p>
+    <p>Fresno began with a real scientific idea: a
+    <a href="https://arxiv.org/abs/2605.19241v2">paper by Mishra and collaborators</a>
+    explores whether dust in the disk around an active supermassive black hole
+    could form enormous, predominantly rocky bodies. Their interiors and
+    subsequent histories remain open questions. Our imagined Fresno escaped
+    that birthplace and was captured into a binary system crowded with
+    comets—an encounter we think can happen, and one reason to look for
+    these bodies around stars. Fresno is a natural target for the comets,
+    but what happens when they deliver water
+    to the surface of a degenerate lava drop is an open question. Its steamy
+    atmosphere is our artistic interpretation, not a predicted outcome.
+    We imagine a thin, hot, opaque skin: dark deposits move and fall back,
+    while localized upwellings appear as bright, violent splashes. The colors,
+    behavior and surface patterns are hypotheses made visible, not a physical
+    simulation.</p>
+    <p>We are looking for evidence of objects like this in Nilgai’s
+    <a href="https://github.com/janearc/nilgai/blob/main/searches/firang/README.md">Firang</a>
+    and <a href="https://github.com/janearc/nilgai/blob/main/searches/firang-2/README.md">Firang 2</a>
+    searches, using real astronomical data. Firang follows stars that might
+    have come from the Galactic Centre; Firang 2 is developing a search for
+    chemical traces of swallowed rocky material. These are searches, not
+    detections. Firang’s first pass found a candidate known as
+    <a href="https://github.com/janearc/nilgai/blob/main/searches/firang/candidates/4081136684118965760/findings.md">Noah’s star</a>;
+    the current interpretation is that it is probably a star from the
+    Gaia-Enceladus merger, not an established Galactic Centre ejectee.
+    That is a candidate star, not a detected lava drop. The Caprica work
+    follows directly from these searches: Slayer began as a way to imagine
+    the very objects we are looking for.</p>
+    <p>There is a scientific feedback loop here: what we render in Slayer
+    can suggest things to look for with Nilgai. Nilgai’s work also renders
+    into <a href="https://github.com/janearc/slayer/blob/v0.1.9/doc/grissom-setup.md">Grissom</a>,
+    a scientific instrument for looking at the sky and Earth. These pictures
+    are beautiful, and they help us ask questions of real data.</p>
+    <p>Fresno’s gravity holds Caprica close. We imagine Caprica
+    <a href="https://science.nasa.gov/moon/tidal-locking/">tidally locked</a>
+    to it: the same face stays turned toward Fresno. The harsh golden world
+    and the blue-green, cloud-covered world in these pictures are both
+    Caprica, seen under different lighting and through different clouds.
+    The two suns can still move across its sky.</p>
+    <p>The binary gives us a way to explore matter transfer, aurorae, orbital
+    mechanics, light and automatic camera placement. These pictures are made
+    with related scene versions and local setups; the luminous transfer and
+    other details are artistic studies, not a complete physical simulation.
+    The point of making this place is to make Slayer better. <em>Semper melioris.</em></p>
+  </header>
+
+  <section class="moving" aria-label="Caprica films">
+    <h2>the system in motion</h2>
+    <p>The opening is a camera pan across Caprica’s limb. Fresno’s new surface study was made with an experimental renderer; its patterns and bright flecks are authored rather than a simulation of eruptions.</p>
+    <div class="grid">
+    <figure><video controls muted loop playsinline preload="metadata" src="assets/caprica/films/caprica-orbit.mp4"></video><h3>caprica: one orbit</h3><figcaption>A camera follows Caprica through one approximately 7.2-hour orbit, compressed into six seconds.</figcaption></figure>
+    <figure><video controls muted loop playsinline preload="metadata" src="assets/caprica/films/fresno-flyaround.mp4"></video><h3>fresno flyaround</h3><figcaption>A one-hour camera flyaround compressed into six seconds. The mottled surface and bright flecks are static, authored visual studies.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="grid" aria-label="The Caprica look book">
+    <figure id="flock"><a href="assets/caprica/04-flock.png"><img src="assets/caprica/04-flock.png" width="960" height="600" loading="lazy" alt="A flock of pale Hatzegopteryx above blue clouds, beneath two distant suns."></a><h3>above azure’s clouds</h3><figcaption>View 04 · An invented flock in the last light above a dark cloud bank.</figcaption></figure>
+    <figure><a href="assets/caprica/01-transfer.png"><img src="assets/caprica/01-transfer.png" width="2048" height="1280" loading="lazy" alt="A bright stellar glow with faint wisps against space."></a><h3>the binary</h3><figcaption>View 01 · A preliminary study of light and transfer wisps between the stars.</figcaption></figure>
+    <figure><a href="assets/caprica/02-crown.png"><img src="assets/caprica/02-crown.png" width="640" height="400" loading="lazy" alt="A partially lit giant beneath blue-violet wisps."></a><h3>amber's crown</h3><figcaption>View 02 · A study of the giant beneath blue-violet illuminated wisps.</figcaption></figure>
+    <figure id="azure"><a href="assets/caprica/03-azure.png"><img src="assets/caprica/03-azure.png" width="2048" height="2048" loading="lazy" alt="A softly banded blue planet against black space."></a><h3>azure</h3><figcaption>View 03 · The blue giant from a distance.</figcaption></figure>
+    <figure><a href="assets/caprica/05-fresno.png"><img src="assets/caprica/05-fresno.png" width="2048" height="2048" loading="lazy" alt="A red lava drop with a halo and bright seams."></a><h3>fresno and its halo</h3><figcaption>View 05 · A lava drop with a restrained halo.</figcaption></figure>
+    <figure id="fresno"><a href="assets/caprica/13-fresno-study.png"><img src="assets/caprica/13-fresno-study.png" width="1024" height="1024" loading="lazy" alt="Dark mottling and small bright points across Fresno’s glowing surface."></a><h3>fresno, close</h3><figcaption>A new, static surface study: dark deposits and bright local events are authored interpretations.</figcaption></figure>
+    <figure><a href="assets/caprica/07-quarter.png"><img src="assets/caprica/07-quarter.png" width="2048" height="2048" loading="lazy" alt="A textured orange cloud deck meets Caprica's dark side."></a><h3>caprica in quarter phase</h3><figcaption>View 07 · The warm day deck meets a blue-gray night.</figcaption></figure>
+    <figure id="night"><a href="assets/caprica/08-night.png"><img src="assets/caprica/08-night.png" width="2048" height="2048" loading="lazy" alt="A dim blue crescent reveals green ground and pale clouds."></a><h3>caprica's night crescent</h3><figcaption>View 08 · Green and blue ground beneath broken clouds.</figcaption></figure>
+    <figure><a href="assets/caprica/09-deck.png"><img src="assets/caprica/09-deck.png" width="2048" height="2048" loading="lazy" alt="A curved orange cloud deck with a ridged whorl."></a><h3>above the deck</h3><figcaption>View 09 · A closer view of Caprica's cloud tops.</figcaption></figure>
+    <figure><a href="assets/caprica/10-terminator.png"><img src="assets/caprica/10-terminator.png" width="2048" height="2048" loading="lazy" alt="The dark-to-orange boundary and bright curved limb of Caprica."></a><h3>caprica's terminator</h3><figcaption>View 10 · Along the boundary between day and night.</figcaption></figure>
+    <figure><a href="assets/caprica/11-pair.png"><img src="assets/caprica/11-pair.png" width="2048" height="2048" loading="lazy" alt="A blue-green Caprica beneath the bright disc of Fresno."></a><h3>caprica and fresno</h3><figcaption>View 11 · A bright development of the pair; Fresno's surface is not resolved in this view.</figcaption></figure>
+    <figure id="amber"><a href="assets/caprica/12-amber.png"><img src="assets/caprica/12-amber.png" width="2048" height="2048" loading="lazy" alt="A pale, banded gas giant against a stellar glow."></a><h3>amber in light</h3><figcaption>View 12 · A simplified local portrait of the giant near the larger star.</figcaption></figure>
+  </section>
+
+  <section class="notes">
+    <h2>making a place</h2>
+    <p>Cetaceans remain an ongoing problem, please manage your expectations.</p>
+    <p>Fresno's mottled surface, bright events, atmospheric wisps and comet-shaped fragments,
+    the flock on Azure, and the colours, lighting and camera choices are
+    authored fiction. The crown and transfer wisps are visual approximations.
+    The scenes do not simulate comet deposition, accretion or animal flight.</p>
+    <p>Working on the system exposed practical problems too: a single
+    exposure could wash out Fresno while leaving Caprica nearly invisible,
+    and an early camera path did not honor its lens width as expected.
+    Keeping the raw light from a render lets us experiment with its print;
+    the <a href="https://github.com/janearc/slayer/blob/v0.1.9/doc/examples/system-book/findings.md">development notes</a>
+    record the results and the questions still open.</p>
+    <p><a href="https://github.com/janearc/slayer/tree/v0.1.9/doc/examples/system-book">Explore the scene files and notes</a>.</p>
+    <h2>sources and inspiration</h2>
+    <p>The wider renderer draws on atmospheric and cloud research; these
+    images do not implement or validate the complete models in those papers.</p>
+    <ul>
+      <li><a href="https://diglib.eg.org/items/0af15b7c-795a-4cca-97d3-4cc9b99126e4">Bruneton and Neyret: Precomputed Atmospheric Scattering</a></li>
+      <li><a href="https://d3d3g8mu99pzk9.cloudfront.net/AndrewSchneider/Nubis-Authoring-Realtime-Volumetric-Cloudscapes-with-the-Decima-Engine-Final.pdf">Schneider and Vos: Nubis cloud rendering</a></li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5248582/">Naish and Witton: Hatzegopteryx neck anatomy</a></li>
+      <li><a href="https://science.nasa.gov/earth/earth-observatory/glow-in-the-dark-clouds-89203/">NASA Earth Observatory: Glow-in-the-Dark Clouds</a></li>
+    </ul>
+  </section>
+  </div>
+</main>
+<footer><div class="wrap"><a href="index.html">back to slayer</a> · <a href="https://github.com/janearc/slayer/releases/tag/v0.1.9">get slayer</a></div></footer>
+</body>
+</html>

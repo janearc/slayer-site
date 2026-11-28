@@ -3,6 +3,8 @@
 Ferruccio is Slayer’s scene editor. You use it to place objects, move the
 camera and find the picture you want to render.
 
+[Download Ferruccio for Apple silicon](https://github.com/janearc/slayer/releases/download/v0.1.9/Ferruccio.dmg) (macOS 13 or later), or see the [release notes](https://github.com/janearc/slayer/releases/tag/v0.1.9).
+
 Start with the Larson, a flying saucer with a person standing beside it
 for scale. Drag the ship, turn it, or move closer to see how it’s built.
 The idea comes from Bryce 3D: give someone a world they can play with,

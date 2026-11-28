@@ -90,6 +90,13 @@ section { padding: 96px 0; }
 section + section { border-top: 1px solid var(--border); }
 .lede { max-width: var(--measure); margin: 20px 0 0; }
 
+/* a planetary system, in its own proportions */
+.caprica-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px 32px; margin-top: 48px; }
+.caprica-grid .wide { grid-column: 1 / -1; }
+.caprica-grid figure img { width: 100%; height: auto; }
+.caprica-grid h3 { margin-top: 16px; }
+.caprica-links { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 32px; font: 400 20px/1.5 var(--display); }
+
 /* source to frame */
 .pair { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; margin-top: 48px; align-items: start; }
 .source { background: var(--code-ground); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
@@ -152,6 +159,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 }
 @media (max-width: 560px) {
   body { font-size: 20px; }
+  .caprica-grid { grid-template-columns: 1fr; gap: 36px; }
+  .caprica-grid .wide { grid-column: auto; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
@@ -163,6 +172,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <a class="lockup" href="#top"><img src="assets/brand/slayer-icon-64.png" alt="" width="32" height="32">slayer</a>
     <nav aria-label="Site">
       <a href="#source">how it works</a>
+      <a href="caprica.html">caprica</a>
       <a href="#frames">frames</a>
       <a href="docs/visual-guide.html">guide</a>
       <a href="https://github.com/janearc/slayer">github</a>
@@ -187,10 +197,54 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       through Metal. The scene stays yours to inspect, edit and build on.</p>
       <div class="actions">
         <a href="https://github.com/janearc/slayer/blob/main/doc/getting-started.md">get started</a>
+        <a href="https://github.com/janearc/slayer/releases/download/v0.1.9/Ferruccio.dmg">get ferruccio for mac</a>
         <a href="https://github.com/janearc/slayer">read the source</a>
       </div>
   </div>
   <div class="sunset" aria-hidden="true"></div>
+
+  <section id="caprica">
+    <div class="wrap">
+      <h2>the caprica system</h2>
+      <p class="lede">An earth-like world orbits a dense, glowing lava drop;
+      a yellow giant crowds one of two suns, and a flock soars above a blue
+      giant. The Caprica system is plausible, but not accurate, deliberately
+      created to be beautiful and stretch the renderer. Its lava drop began
+      with a real <a href="https://arxiv.org/abs/2605.19241v2">scientific idea</a>—and
+      the search for objects like it is why Slayer began.</p>
+      <div class="caprica-grid">
+        <figure class="wide">
+          <a href="caprica.html"><img src="assets/caprica/00-limb-fresno.png" width="2048" height="1152" loading="lazy" alt="Fresno glows through a copper haze above Caprica’s curved cloud limb."></a>
+          <h3>looking up from caprica</h3>
+          <figcaption>Fresno above the clouds of the world that orbits it.</figcaption>
+        </figure>
+        <figure>
+          <a href="caprica.html#night"><img src="assets/caprica/08-night.png" width="2048" height="2048" loading="lazy" alt="Caprica's blue-green face and pale clouds emerge from the night side."></a>
+          <h3>caprica at night</h3>
+          <figcaption>A crescent of sea and cloud.</figcaption>
+        </figure>
+        <figure>
+          <a href="caprica.html#fresno"><img src="assets/caprica/13-fresno-study.png" width="1024" height="1024" loading="lazy" alt="Dark mottling and small bright points across Fresno’s glowing surface."></a>
+          <h3>fresno, close</h3>
+          <figcaption>An imagined surface of dark deposits and violent bright points.</figcaption>
+        </figure>
+        <figure>
+          <a href="caprica.html#azure"><img src="assets/caprica/03-azure.png" width="2048" height="2048" loading="lazy" alt="Azure, a dark blue banded giant against black space."></a>
+          <h3>azure</h3>
+          <figcaption>A softly banded blue giant.</figcaption>
+        </figure>
+        <figure>
+          <a href="caprica.html#amber"><img src="assets/caprica/12-amber.png" width="2048" height="2048" loading="lazy" alt="Amber, a pale banded gas giant against the glare of its star."></a>
+          <h3>amber</h3>
+          <figcaption>A giant near the larger star.</figcaption>
+        </figure>
+      </div>
+      <div class="caprica-links">
+        <a href="caprica.html">explore the system</a>
+        <a href="https://github.com/janearc/slayer/tree/v0.1.9/doc/examples/system-book">the scene files</a>
+      </div>
+    </div>
+  </section>
 
   <section id="source">
     <div class="wrap">
@@ -198,12 +252,13 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p class="lede">A <strong>job</strong> names a scene, a film and a
       moment. This job places the camera on Mauna Kea at dusk, using NOAA
       elevation data, with the two Keck domes above the clouds. The YAML
-      below is the job used to render the image beside it.</p>
+      below is adapted from the job used to render the image beside it,
+      with local file paths made portable.</p>
 
       <div class="pair">
         <div class="source">
           <div class="name">f05-maunakea-cinder-2k.yaml</div>
-<pre><span><span class="k">$schema:</span> https://github.com/janearc/slayer/schemas/job-v1.json</span><span><span class="k">scene:</span></span><span>  <span class="k">named:</span> heard</span><span>  <span class="k">with:</span></span><span>    <span class="k">stage:</span></span><span>      <span class="k">kind:</span> kecks</span><span>      <span class="k">eye:</span> [100, 45, 210]</span><span>      <span class="k">end-eye:</span> [90, 44, 200]</span><span>      <span class="k">look:</span> [-30, 13, 0]</span><span>      <span class="k">wide:</span> 68</span><span>      <span class="k">exposure:</span> 1.4</span><span>      <span class="k">aim:</span> [180, 180]</span><span>      <span class="k">elevation:</span> [0, 0]</span><span>      <span class="k">sun:</span> [2.5, 1.5]</span><span>      <span class="k">sky-hours:</span> [0, 0.3]</span><span>      <span class="k">interior:</span> false</span><span>      <span class="k">terrain:</span> /Users/jane/mesh/the-vorrh/data/slayer/terrain/hawaii/noaa-crm/noaa-hawaii-crm2023-big-island-float.tif</span><span>    <span class="k">from:</span> 61.81818181818181</span><span>    <span class="k">until:</span> 65.45454545454545</span><span>    <span class="k">bpm:</span> 66</span><span><span class="k">film:</span> {width: 2048, height: 1152, rays: 4, wide: 68, exposure: 1.4}</span><span><span class="k">renderer:</span> gpu</span><span><span class="k">at:</span> {value: 64, unit: s}</span><span><span class="k">outputs:</span></span><span>  <span class="k">picture:</span> /Users/jane/mesh/the-vorrh/renders/frames/2026-11-15-quell-f05-maunakea-cinder-2k/proof.png</span></pre>
+<pre><span><span class="k">$schema:</span> https://github.com/janearc/slayer/schemas/job-v1.json</span><span><span class="k">scene:</span></span><span>  <span class="k">named:</span> heard</span><span>  <span class="k">with:</span></span><span>    <span class="k">stage:</span></span><span>      <span class="k">kind:</span> kecks</span><span>      <span class="k">eye:</span> [100, 45, 210]</span><span>      <span class="k">end-eye:</span> [90, 44, 200]</span><span>      <span class="k">look:</span> [-30, 13, 0]</span><span>      <span class="k">wide:</span> 68</span><span>      <span class="k">exposure:</span> 1.4</span><span>      <span class="k">aim:</span> [180, 180]</span><span>      <span class="k">elevation:</span> [0, 0]</span><span>      <span class="k">sun:</span> [2.5, 1.5]</span><span>      <span class="k">sky-hours:</span> [0, 0.3]</span><span>      <span class="k">interior:</span> false</span><span>      <span class="k">terrain:</span> data/noaa-hawaii-crm2023-big-island-float.tif</span><span>    <span class="k">from:</span> 61.81818181818181</span><span>    <span class="k">until:</span> 65.45454545454545</span><span>    <span class="k">bpm:</span> 66</span><span><span class="k">film:</span> {width: 2048, height: 1152, rays: 4, wide: 68, exposure: 1.4}</span><span><span class="k">renderer:</span> gpu</span><span><span class="k">at:</span> {value: 64, unit: s}</span><span><span class="k">outputs:</span></span><span>  <span class="k">picture:</span> out/maunakea/proof.png</span></pre>
           <div class="run">$ slayer draw f05-maunakea-cinder-2k.yaml</div>
         </div>
         <figure>
@@ -472,8 +527,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </div>
 
       <div class="counts">
-        <div><b>297k</b><span>lines of Go</span></div>
-        <div><b>310k</b><span>lines of tests</span></div>
+        <div><b>0.1.9</b><span>released november 2026</span></div>
+        <div><b>12</b><span>views of caprica</span></div>
       </div>
     </div>
   </section>
