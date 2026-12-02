@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>futian · slayer</title>
+<meta name="description" content="Eight views of Futian, a city on the shore of Shenzhen Bay: towers, a bridge, lasers and air, all drawn by Slayer from a set file.">
+<link rel="icon" href="assets/brand/slayer-icon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="assets/css/theme.css">
+<style>
+:root { color-scheme: dark; --display: "Avenir Next", "Nunito Sans", sans-serif; --text: "Iowan Old Style", "Source Serif 4", Georgia, serif; --gutter: clamp(16px, 5vw, 56px); }
+* { box-sizing: border-box; }
+html { background: var(--ground); scroll-behavior: smooth; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 24px/1.75 var(--text); letter-spacing: .015em; font-variant-ligatures: none; -webkit-text-size-adjust: 100%; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 3px; }
+img { display: block; width: 100%; height: auto; background: var(--panel); border-radius: 4px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter); }
+.bar { border-bottom: 1px solid var(--border); }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+.lockup { display: flex; align-items: center; gap: 10px; color: var(--heading); text-decoration: none; font: 800 26px/1 var(--display); }
+.lockup img { width: 32px; height: 32px; border-radius: 7px; }
+.bar nav { display: flex; flex-wrap: wrap; gap: 24px; font: 400 18px/1.4 var(--display); }
+.bar nav a { color: var(--ink); text-decoration: none; }
+.bar nav a:hover { color: var(--link); }
+.opening { margin: 0; background: var(--ground); }
+.opening video { display: block; width: 100%; height: auto; max-height: 76vh; object-fit: cover; }
+.opening .still { display: none; }
+.opening img { width: 100%; height: auto; max-height: 76vh; object-fit: cover; border-radius: 0; }
+header.intro { padding: 64px 0 40px; max-width: 820px; }
+.eyebrow { color: var(--accent); font: 400 18px/1.5 var(--display); }
+h1, h2, h3 { margin: 0; color: var(--heading); font-family: var(--display); font-weight: 800; letter-spacing: -.01em; text-wrap: balance; }
+h1 { font-size: clamp(48px, 7vw, 86px); line-height: 1.04; margin-top: 12px; }
+h2 { font-size: clamp(30px, 4vw, 44px); line-height: 1.15; }
+h3 { font-size: 26px; line-height: 1.25; }
+header.intro p { margin: 28px 0 0; }
+figure { margin: 0; }
+figure h3 { margin-top: 16px; }
+figcaption { margin-top: 10px; font-size: 18px; line-height: 1.6; color: var(--dim); }
+
+.moving { margin: 32px 0 80px; }
+.moving .grid { margin-top: 32px; }
+.moving video { display: block; width: 100%; height: auto; background: var(--panel); }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px 32px; }
+.notes { border-top: 1px solid var(--border); margin-top: 96px; padding: 64px 0 96px; max-width: 850px; }
+.notes p, .notes ul { margin: 20px 0 0; }
+.notes h2:not(:first-child) { margin-top: 56px; }
+footer { border-top: 1px solid var(--border); padding: 40px 0 56px; color: var(--dim); font-size: 18px; }
+@media (max-width: 700px) { body { font-size: 20px; } .grid { grid-template-columns: 1fr; gap: 48px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .opening video { display: none; } .opening .still { display: block; } }
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="lockup" href="index.html"><img src="assets/brand/slayer-icon-64.png" alt="" width="32" height="32">slayer</a>
+  <nav aria-label="Site"><a href="index.html#source">how it works</a><a href="index.html#frames">frames</a><a href="https://github.com/janearc/slayer">github</a></nav>
+</div></header>
+<main>
+  <figure class="opening">
+    <a href="assets/futian/00-night-bay.png"><img src="assets/futian/00-night-bay.png" width="2048" height="1152" alt="Futian’s towers at night across a dark bay, seven laser beams fanned from one roof, a bridge deck with lit windows at the left."></a>
+  </figure>
+  <div class="wrap">
+  <header class="intro">
+    <div class="eyebrow">a city in eight views</div>
+    <h1>futian</h1>
+    <p>Futian is a city on the shore of Shenzhen Bay, built in Slayer from
+    a set file. Its towers stand along the shore, some of them lit and
+    signed, behind a belt of mangroves. A bridge of buildings
+    crosses the bay on cables. Lasers fan from the roofs, haze and fog
+    hang between the towers, and boats sit on the water.</p>
+    <p>Every picture here is drawn by Slayer from that set, which is in the
+    <a href="https://github.com/janearc/slayer/blob/main/sets/futian-shore.yaml">Slayer repository</a>.
+    Nothing is painted or retouched. The first two are drawn at full size;
+    the rest are smaller.</p>
+  </header>
+
+  <section class="grid" aria-label="The Futian views">
+    <figure id="alley"><a href="assets/futian/01-alley.png"><img src="assets/futian/01-alley.png" width="2048" height="1820" loading="lazy" alt="A canal between towers at sunset, lamps blooming pink and yellow in the fog and reflected in the water."></a><h3>the canal alley</h3><figcaption>View 01 · A street canal at the foot of the towers, seen from just above the water. Lamps bloom pink, yellow and white in the fog and the sunset shows through the gap at the end.</figcaption></figure>
+    <figure id="bay"><a href="assets/futian/02-bay.png"><img src="assets/futian/02-bay.png" width="1080" height="960" loading="lazy" alt="The underside of a bridge deck and one of its towers, with the skyline and fanned lasers beyond."></a><h3>under the bridge</h3><figcaption>View 02 · From the water, close under the bridge deck and one of its towers. The skyline is small beyond and the lasers fan across the sky.</figcaption></figure>
+    <figure id="above"><a href="assets/futian/03-above.png"><img src="assets/futian/03-above.png" width="1080" height="960" loading="lazy" alt="Towers with lit signs seen from above, the bay and far hills behind them in an orange sky."></a><h3>above the roofs</h3><figcaption>View 03 · From 320 m over the roofs, looking toward the bay. The bay and the hills across it show behind the towers.</figcaption></figure>
+    <figure id="crowns"><a href="assets/futian/04-crowns.png"><img src="assets/futian/04-crowns.png" width="1080" height="960" loading="lazy" alt="The tops of towers with lit signs against a sunset sky and cloud."></a><h3>crowns</h3><figcaption>View 04 · From 230 m behind the city, level with the tops of the towers and looking at the sunset. Signs are lit on two of them.</figcaption></figure>
+    <figure id="outlook"><a href="assets/futian/05-outlook.png"><img src="assets/futian/05-outlook.png" width="1080" height="960" loading="lazy" alt="Lasers fanned across a sunset sky over the bay, tower fronts and bridge cables at the right."></a><h3>the outlook</h3><figcaption>View 05 · From 190 m over the seaward front of the city. The lasers fan across the sky, the sun’s glow and its path lie on the water, and boats sit below. Tower fronts and the bridge’s cables stand at the right.</figcaption></figure>
+    <figure id="rear"><a href="assets/futian/06-rear.png"><img src="assets/futian/06-rear.png" width="1080" height="960" loading="lazy" alt="The skyline dark against the sunset, with orange-lit cloud above."></a><h3>from behind</h3><figcaption>View 06 · The skyline from behind the city, dark against the sunset, with cloud lit orange above.</figcaption></figure>
+    <figure id="lasers"><a href="assets/futian/07-lasers.png"><img src="assets/futian/07-lasers.png" width="1080" height="960" loading="lazy" alt="A low skyline under heavy dark cloud, the bridge at the left and one laser beam across the sky."></a><h3>from far out</h3><figcaption>View 07 · From far out on the water. The bridge is at the left and the skyline sits low under heavy cloud, with one beam across.</figcaption></figure>
+  </section>
+
+  <section class="notes">
+    <h2>about these pictures</h2>
+    <p>Each picture is drawn with a few rays to the pixel, so some grain
+    remains: white specks in the air, and coloured sparkle on the water
+    under the lasers. The night view at the top is drawn at 25 rays a
+    pixel and the canal alley at 16; the others at 4.</p>
+    <p>The night view is the bay again, close under the bridge, with the
+    city lit only by its own lamps, lasers and windows.</p>
+    <p><a href="https://github.com/janearc/slayer/blob/main/sets/futian-shore.yaml">Read the set file</a>.</p>
+  </section>
+  </div>
+</main>
+<footer><div class="wrap"><a href="index.html">back to slayer</a> · <a href="caprica.html">the caprica system</a> · <a href="https://github.com/janearc/slayer">github</a></div></footer>
+</body>
+</html>
