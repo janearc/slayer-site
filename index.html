@@ -175,6 +175,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <a href="caprica.html">caprica</a>
       <a href="basin.html">tidal basin</a>
       <a href="futian.html">futian</a>
+      <a href="docs/scene-studies.html">scene studies</a>
       <a href="#frames">frames</a>
       <a href="docs/visual-guide.html">guide</a>
       <a href="https://github.com/janearc/slayer">github</a>
@@ -191,9 +192,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
   <div class="wrap cover-title">
       <h1>a scene in yaml.<br>a finished frame out.</h1>
-      <p>Build worlds, render films and compose their soundtracks on your
-      laptop. Slayer brings procedural models, physically grounded light
-      transport and music into one open-source system.</p>
+      <p>Slayer is a Go ray tracer I built for computational astronomy.
+      It follows light from emitters to sensors, and uses the same
+      engine to render procedural worlds.</p>
       <p>Describe a scene in plain text, explore it in Ferruccio, or work
       with a coding agent. Slayer renders on the CPU or on your Mac’s GPU
       through Metal. The scene stays yours to inspect, edit and build on.</p>
@@ -210,9 +211,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <h2>the caprica system</h2>
       <p class="lede">An earth-like world orbits a dense, glowing lava drop;
       a yellow giant crowds one of two suns, and a flock soars above a blue
-      giant. The Caprica system is plausible, but not accurate, deliberately
-      created to be beautiful and stretch the renderer. Its lava drop began
-      with a real <a href="https://arxiv.org/abs/2605.19241v2">scientific idea</a>—and
+      giant. The fictional system uses modelled orbits and light transport.
+      Its lava drop began with a real <a href="https://arxiv.org/abs/2605.19241v2">scientific idea</a>—and
       the search for objects like it is why Slayer began.</p>
       <div class="caprica-grid">
         <figure class="wide">
@@ -243,6 +243,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </div>
       <div class="caprica-links">
         <a href="caprica.html">explore the system</a>
+        <a href="docs/scene-studies.html#caprica">caprica’s physics</a>
         <a href="https://github.com/janearc/slayer/tree/v0.1.9/doc/examples/system-book">the scene files</a>
       </div>
     </div>
@@ -274,6 +275,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </div>
       <div class="caprica-links">
         <a href="basin.html">see the basin</a>
+        <a href="docs/scene-studies.html#tidal-basin">how the basin changes with the date</a>
       </div>
     </div>
   </section>
@@ -304,7 +306,22 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </div>
       <div class="caprica-links">
         <a href="futian.html">explore futian</a>
+        <a href="docs/scene-studies.html#futian">how futian was built</a>
         <a href="https://github.com/janearc/slayer/blob/main/sets/futian-shore.yaml">the set file</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="bajor">
+    <div class="wrap">
+      <h2>bajor and vaults</h2>
+      <p class="lede">One world catalogue names the Milky Way, a particular
+      dinosaur in San Francisco and two telescopes on opposite sides of a
+      wormhole. The Bajor construction records what each camera asks for
+      and what a light-path solver would still need.</p>
+      <div class="caprica-links">
+        <a href="docs/scene-studies.html#bajor">read the bajor study</a>
+        <a href="https://github.com/janearc/slayer-sets/tree/529191dde3b7af78454b3781c053f991baedd548/bajor">see the Go source and YAZ archive</a>
       </div>
     </div>
   </section>

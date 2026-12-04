@@ -22,3 +22,4 @@ run preview . :: go run tools/preview/main.go
 #                 link filter, one small file of metadata per page.
 run docs . :: pandoc docs/src/visual-guide.md --from gfm --to html5 --standalone --template tools/docs/template.html --lua-filter tools/docs/links.lua --metadata-file tools/docs/visual-guide.yaml --toc --toc-depth 2 --syntax-highlighting none --output docs/visual-guide.html
 run docs . :: pandoc docs/pages/ferruccio.md --from gfm --to html5 --standalone --template tools/docs/template.html --lua-filter tools/docs/links.lua --metadata-file tools/docs/ferruccio.yaml --syntax-highlighting none --output docs/ferruccio.html
+run docs . :: pandoc docs/pages/scene-studies.md --from markdown --to html5 --standalone --template tools/docs/template.html --metadata-file tools/docs/scene-studies.yaml --syntax-highlighting none --output docs/scene-studies.html
