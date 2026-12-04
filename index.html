@@ -202,6 +202,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <a href="https://github.com/janearc/slayer/blob/main/doc/getting-started.md">get started</a>
         <a href="https://github.com/janearc/slayer/releases/download/v0.1.9/Ferruccio.dmg">get ferruccio for mac</a>
         <a href="https://github.com/janearc/slayer">read the source</a>
+        <a href="#flight-deck">watch flight deck</a>
       </div>
   </div>
   <div class="sunset" aria-hidden="true"></div>
@@ -349,6 +350,35 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           which is right at 4,145 meters.</figcaption>
         </figure>
       </div>
+    </div>
+  </section>
+
+  <section id="flight-deck">
+    <div class="wrap">
+      <h2>flight deck · canyon run</h2>
+      <p class="lede">Flight Deck is a terminal arcade flyer. Pilot Slayer’s
+      X-1 or XB-70 over a procedurally generated river canyon and time your
+      shots to <cite>Apron Lights</cite>.</p>
+
+      <div class="caprica-grid">
+        <figure class="wide">
+          <video src="assets/films/flight-deck-canyon-run.mp4"
+                 poster="assets/frames/flight-deck-canyon-run.jpg"
+                 width="1920" height="1080" controls playsinline preload="none"
+                 aria-label="Flight Deck Canyon Run gameplay with the Apron Lights soundtrack">
+            <track kind="captions" src="assets/films/flight-deck-canyon-run.vtt" srclang="en" label="English">
+            <a href="assets/films/flight-deck-canyon-run.mp4">download the Flight Deck capture</a>
+          </video>
+          <figcaption>A 25-second development capture. The pilot switches from
+          the orange X-1 to the white XB-70, clears all three waves and finishes
+          with 3,950 points.</figcaption>
+        </figure>
+      </div>
+
+      <p class="lede">The canyon uses Slayer’s seeded terrain generator. The
+      game draws the terrain in perspective and CVT updates changed terminal
+      cells. <cite>Apron Lights</cite> was written and rendered in Rondocode.
+      Slayer follows the audio playback position on macOS to time the beat grid.</p>
     </div>
   </section>
 
