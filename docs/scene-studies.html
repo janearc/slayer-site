@@ -130,29 +130,39 @@ objects outside that view. <a
 href="https://github.com/janearc/slayer/blob/main/doc/plan-before-staging.md">Recorded
 workload and planning limits</a></p>
 <h2 id="bajor">bajor and vaults</h2>
-<p>The Bajor construction branches from the Milky Way to Earth, San
-Francisco, the Polo Fields and a particular Diplodocus. A separate
-branch names Sagittarius A* and S2. Two more branches hold telescopes
-near the Bajor and Idiran wormhole mouths. The published Go-authored
-archive carries 23 entities, 12 pins, two relations, three recipes and
-nine proposed views in 3,255 bytes. <a
+<p>A single YAZ can describe a universe. At galaxy scale, the idea is to
+store rules and seeds for distributing billions of galaxies. A generator
+uses seeded random sampling to place detail on demand as a view needs
+it. The same description can take you from a galaxy to a planet, a city,
+or one creature. The work for a view should depend on what can affect
+it. A camera in the Polo Fields needs its surroundings and the light
+that reaches them, while most of San Francisco can stay in the
+recipe.</p>
+<p>The important part is what happens when you find something you want
+to keep. Seeded sampling can give you the same generated member again.
+Vaults gives it a stable identity from its world, parent and member key.
+You can pin it or save your edits in an overlay, and that record can
+survive a change to the generator. A tombstone can hide a member without
+rewriting the recipe. Once you have observed a place, you can keep your
+version of it and return to it from another view.</p>
+<p>Bajor shows the scale change in a 3,255-byte Go-authored archive.
+Follow the Milky Way through Sol, Earth and San Francisco to a
+particular Diplodocus in the Polo Fields. Another branch names
+Sagittarius A* and S2. The Bajor and Idiran branches each name a
+telescope and a wormhole mouth. The file holds 23 entities, 12 pins, two
+relations, three recipes and nine proposed views. <a
 href="https://github.com/janearc/slayer-sets/tree/529191dde3b7af78454b3781c053f991baedd548/bajor">Go
 construction and YAZ archive</a></p>
-<p>The fiction puts the mouths about 90,000 light-years apart through
-ordinary space. Pointing one telescope at the other would need the
-observer’s position at reception and the target’s position when the
-light left, roughly 90,000 years earlier. The proposed wormhole path has
-its own relation. Its path length and optics, along with the telescope
-pointing histories, remain unspecified in the file.</p>
-<p>Vaults gives a member a durable identity through its world, parent
-and member key. A recipe can generate a member from a seed, while pins
-and overlays keep authored records and tombstones hide members. A
-relation can join two branches without moving either. A scope commits at
-its own revision, so an older writer cannot silently overwrite a newer
-edit. The separate Caprica Vaults fixture provides a working query. Its
-underwater view selects 600 numbered fish slots. The transfer view
-selects zero. A draw resolves the camera and stages the bundled scene
-separately from that catalogue query. <a
+<p>The fiction puts the two mouths about 90,000 light-years apart
+through ordinary space. One telescope pointing at the other would need a
+target position from roughly 90,000 years earlier. The relation for the
+wormhole leaves its path length and optics for a future solver.</p>
+<p>The public Caprica fixture shows on-demand selection working in the
+catalogue. Look underwater and the query selects 600 numbered fish
+slots. Switch to the transfer view and it opens none of those slots.
+Today the renderer stages the bundled scene separately. The
+universe-sized design calls for generators at those larger scales and
+for the draw to use the catalogue to decide what to construct. <a
 href="https://github.com/janearc/slayer/tree/main/vaults">Vaults and the
 Caprica fixture</a></p>
 <p><a href="../">back to Slayer</a></p>
