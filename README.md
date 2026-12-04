@@ -20,7 +20,7 @@ to jane michelle arc. Louie Sakoda maintains it.
 - `catalogue/` is the manufactory's specimen book, in the site's design.
 - `docs/` holds reading pages: `visual-guide.html` is copied from slayer's
   own guide at the commit it names; `ferruccio.html` is written for the
-  site, from `docs/pages/`.
+  site, from `docs/pages/`. `scene-studies.html` follows Caprica, the Tidal Basin, Futian and Bajor from their source inputs to the published frames or construction archive.
 - Vercel deploys every push to `main`, and a preview of every pull request.
 
 game holds what a person runs here:

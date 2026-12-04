@@ -175,6 +175,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <a href="caprica.html">caprica</a>
       <a href="basin.html">tidal basin</a>
       <a href="futian.html">futian</a>
+      <a href="docs/scene-studies.html">scene studies</a>
       <a href="#frames">frames</a>
       <a href="docs/visual-guide.html">guide</a>
       <a href="https://github.com/janearc/slayer">github</a>
@@ -191,9 +192,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
   <div class="wrap cover-title">
       <h1>a scene in yaml.<br>a finished frame out.</h1>
-      <p>Build worlds, render films and compose their soundtracks on your
-      laptop. Slayer brings procedural models, physically grounded light
-      transport and music into one open-source system.</p>
+      <p>Slayer is a Go ray tracer I built for computational astronomy.
+      It follows light from emitters to sensors, and uses the same
+      engine to render procedural worlds.</p>
       <p>Describe a scene in plain text, explore it in Ferruccio, or work
       with a coding agent. Slayer renders on the CPU or on your Mac’s GPU
       through Metal. The scene stays yours to inspect, edit and build on.</p>
@@ -201,6 +202,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <a href="https://github.com/janearc/slayer/blob/main/doc/getting-started.md">get started</a>
         <a href="https://github.com/janearc/slayer/releases/download/v0.1.9/Ferruccio.dmg">get ferruccio for mac</a>
         <a href="https://github.com/janearc/slayer">read the source</a>
+        <a href="#flight-deck">watch flight deck</a>
       </div>
   </div>
   <div class="sunset" aria-hidden="true"></div>
@@ -210,9 +212,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <h2>the caprica system</h2>
       <p class="lede">An earth-like world orbits a dense, glowing lava drop;
       a yellow giant crowds one of two suns, and a flock soars above a blue
-      giant. The Caprica system is plausible, but not accurate, deliberately
-      created to be beautiful and stretch the renderer. Its lava drop began
-      with a real <a href="https://arxiv.org/abs/2605.19241v2">scientific idea</a>—and
+      giant. The fictional system uses modelled orbits and light transport.
+      Its lava drop began with a real <a href="https://arxiv.org/abs/2605.19241v2">scientific idea</a>—and
       the search for objects like it is why Slayer began.</p>
       <div class="caprica-grid">
         <figure class="wide">
@@ -243,6 +244,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </div>
       <div class="caprica-links">
         <a href="caprica.html">explore the system</a>
+        <a href="docs/scene-studies.html#caprica">caprica’s physics</a>
         <a href="https://github.com/janearc/slayer/tree/v0.1.9/doc/examples/system-book">the scene files</a>
       </div>
     </div>
@@ -274,6 +276,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </div>
       <div class="caprica-links">
         <a href="basin.html">see the basin</a>
+        <a href="docs/scene-studies.html#tidal-basin">how the basin changes with the date</a>
       </div>
     </div>
   </section>
@@ -304,7 +307,26 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </div>
       <div class="caprica-links">
         <a href="futian.html">explore futian</a>
+        <a href="docs/scene-studies.html#futian">how futian was built</a>
         <a href="https://github.com/janearc/slayer/blob/main/sets/futian-shore.yaml">the set file</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="bajor">
+    <div class="wrap">
+      <h2>bajor and vaults</h2>
+      <p class="lede">Describe a universe in one YAZ. Vaults is designed to
+      hold the seeds and rules for billions of galaxies, then generate detail
+      on demand as you move from a galaxy to a street in San Francisco. Once
+      you observe a place, you can give what you found a name, keep it and
+      come back to it. The rest of the universe stays in the recipe.</p>
+      <p class="lede">Bajor shows how that fits together. Its 3,255-byte
+      construction names the Milky Way, a particular Diplodocus in San
+      Francisco and two telescopes on opposite sides of a wormhole.</p>
+      <div class="caprica-links">
+        <a href="docs/scene-studies.html#bajor">read the bajor study</a>
+        <a href="https://github.com/janearc/slayer-sets/tree/529191dde3b7af78454b3781c053f991baedd548/bajor">see the Go source and YAZ archive</a>
       </div>
     </div>
   </section>
@@ -331,6 +353,43 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           lit below the summit, and cinder underfoot. Not a tree in sight,
           which is right at 4,145 meters.</figcaption>
         </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="flight-deck">
+    <div class="wrap">
+      <h2>flight deck · canyon run</h2>
+      <p class="lede">Flight Deck is a terminal arcade flyer. Pilot Slayer’s
+      X-1 or XB-70 over a procedurally generated river canyon and time your
+      shots to <cite>Apron Lights</cite>.</p>
+
+      <div class="caprica-grid">
+        <figure class="wide">
+          <video src="assets/films/flight-deck-canyon-run.mp4"
+                 poster="assets/frames/flight-deck-canyon-run.jpg"
+                 width="1920" height="1080" controls playsinline preload="none"
+                 aria-label="Flight Deck Canyon Run gameplay with the Apron Lights soundtrack">
+            <track kind="captions" src="assets/films/flight-deck-canyon-run.vtt" srclang="en" label="English">
+            <a href="assets/films/flight-deck-canyon-run.mp4">download the Flight Deck capture</a>
+          </video>
+          <figcaption>A 25-second development capture. The pilot switches from
+          the orange X-1 to the white XB-70, clears all three waves and finishes
+          with 3,950 points.</figcaption>
+        </figure>
+      </div>
+
+      <p class="lede">Slayer makes music-driven action easy to author. Give
+      the score a beat grid and use it to time the action. In Flight Deck,
+      a shot within 70 ms of a beat covers a wider lane. In a film, the same
+      approach lets you flash a light on a drum hit or start a motion at the
+      top of a bar. The cues follow the music as it plays.</p>
+      <p class="lede"><cite>Apron Lights</cite> was written and rendered in
+      Rondocode. On macOS the game reads the soundtrack’s playback position
+      to stay on the beat. Slayer generates the canyon from a seed, and CVT
+      updates the terminal cells that change.</p>
+      <div class="caprica-links">
+        <a href="https://github.com/janearc/slayer/blob/main/doc/music.md#play-scene-channels-from-the-song">see how Slayer times animation to music</a>
       </div>
     </div>
   </section>
